@@ -2,6 +2,32 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "cuDNFRxskno",
+      "title": "O Recado",
+      "artist": "Luan Santana",
+      "album": "ALÉM DO REGISTRO (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "spotify": "",
+        "appleMusic": "https://music.apple.com/br/song/o-recado-ao-vivo/6828748665",
+        "youtube": "https://youtu.be/HHTC0kNqDqc?si=lsVIoc3mlCBZuZVB",
+        "deezer": ""
+      }
+    },
+    {
+      "videoId": "9-DyO9zVlvM",
+      "title": "O Cuidador do Fogo",
+      "artist": "Victor & Leo",
+      "album": "Victor & Leo (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "spotify": "https://open.spotify.com/track/4IPyUk6mrzYjH2W5djCWzS",
+        "appleMusic": "https://music.apple.com/br/song/o-cuidador-do-fogo-ao-vivo/307672008",
+        "youtube": "https://youtu.be/t4BIdEH1MIY?si=17vrWdaBTCkXcCBy",
+        "deezer": ""
+      }
+    },
+    {
       "videoId": "jeTG8ZpHAvY",
       "title": "Se Amando nas BR 🛣 (backing vocal)",
       "artist": "Ana Castela",
