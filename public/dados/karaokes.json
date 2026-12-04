@@ -2,6 +2,19 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "pj7ZA4HgdL8",
+      "title": "Como Você Fazia",
+      "artist": "Simaria",
+      "album": "Tô Bem (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "https://music.apple.com/br/song/como-voce-fazia-ao-vivo/6835500259",
+        "deezer": "",
+        "spotify": "",
+        "youtube": "https://youtu.be/mtdHlDa8kCs?si=jeDdB18zd-UntKdQ"
+      }
+    },
+    {
       "videoId": "cuDNFRxskno",
       "title": "O Recado",
       "artist": "Luan Santana",
