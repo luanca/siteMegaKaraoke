@@ -2,6 +2,45 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "peUGJkWWnn8",
+      "title": "Whisky com Saudade",
+      "artist": "Simaria",
+      "album": "Tô Bem (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "https://music.apple.com/br/song/whisky-com-saudade-ao-vivo/6835500268",
+        "youtube": "https://youtu.be/DV3A98T6ERo?si=RifDBTusaDx75YsA",
+        "spotify": "",
+        "deezer": ""
+      }
+    },
+    {
+      "videoId": "aRGdp7mtEH4",
+      "title": "Problema",
+      "artist": "Simaria",
+      "album": "Tô Bem (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "https://music.apple.com/br/song/problema-ao-vivo/6835500469",
+        "youtube": "https://youtu.be/93ZYshEXzak?si=owlm2Gk-e8EtTDwY",
+        "spotify": "",
+        "deezer": ""
+      }
+    },
+    {
+      "videoId": "6Js0tci2jp0",
+      "title": "A Casa Mais Solitária da Rua",
+      "artist": "Simaria",
+      "album": "Tô Bem (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "https://music.apple.com/br/song/a-casa-mais-solitaria-da-rua-ao-vivo/6835500467",
+        "youtube": "https://youtu.be/snoECwZ71qs?si=28vVJSB0Gw8tv2pq",
+        "spotify": "",
+        "deezer": ""
+      }
+    },
+    {
       "videoId": "pj7ZA4HgdL8",
       "title": "Como Você Fazia",
       "artist": "Simaria",
