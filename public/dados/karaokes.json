@@ -2,6 +2,45 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "E6rewy8z-mc",
+      "title": "Primeiro Gole",
+      "artist": "Naiara Azevedo",
+      "album": "Totalmente Diferente",
+      "visibility": "public",
+      "originalLinks": {
+        "youtube": "https://youtu.be/d4WyMkHTgLA?si=Jpuw9wRvQnV_qfBB",
+        "deezer": "",
+        "appleMusic": "https://music.apple.com/br/song/primeiro-gole/1245771434",
+        "spotify": ""
+      }
+    },
+    {
+      "videoId": "vH7fkUtcWTk",
+      "title": "Entre Ela e Eu",
+      "artist": "Naiara Azevedo",
+      "album": "Totalmente Diferente",
+      "visibility": "public",
+      "originalLinks": {
+        "youtube": "https://youtu.be/KfYEfHFc11o?si=nYya92ZFMookK_gy",
+        "deezer": "",
+        "appleMusic": "https://music.apple.com/br/song/entre-ela-e-eu/1245771444",
+        "spotify": ""
+      }
+    },
+    {
+      "videoId": "d6ShYPOCYdY",
+      "title": "Criado Com Vó",
+      "artist": "Naiara Azevedo",
+      "album": "Naiara 15 (Ao Vivo em São Paulo)",
+      "visibility": "public",
+      "originalLinks": {
+        "youtube": "https://youtu.be/713zWHTPRBI?si=uZa-K2P9dLn5d_S2",
+        "deezer": "",
+        "appleMusic": "https://music.apple.com/br/song/criado-com-vo-naiara-15-ao-vivo-em-sao-paulo/6815468361",
+        "spotify": ""
+      }
+    },
+    {
       "videoId": "peUGJkWWnn8",
       "title": "Whisky com Saudade",
       "artist": "Simaria",
