@@ -2,6 +2,19 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "I3aYoVwG91Q",
+      "title": "Chorei Pra Dentro",
+      "artist": "Pedro e Benicio, Mariana Fagundes",
+      "album": "Chorei Pra Dentro",
+      "visibility": "public",
+      "originalLinks": {
+        "deezer": "https://www.deezer.com/track/4146558032",
+        "youtube": "https://youtu.be/3E-vWNYol2s?si=fEt783mslvqvaxzi",
+        "spotify": "",
+        "appleMusic": "https://music.apple.com/br/song/chorei-pra-dentro/6789696253"
+      }
+    },
+    {
       "videoId": "E6rewy8z-mc",
       "title": "Primeiro Gole",
       "artist": "Naiara Azevedo",
