@@ -2,6 +2,32 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "gVwOAXma5aM",
+      "title": "Nem Doeu",
+      "artist": "Matheus & Kauan",
+      "album": "10 Anos Na Praia (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "youtube": "https://youtu.be/2aXRXl4tPn0?si=vjoxSBdjmdd7KwOk",
+        "appleMusic": "https://music.apple.com/br/song/nem-doeu-ao-vivo/1515870590",
+        "deezer": "",
+        "spotify": ""
+      }
+    },
+    {
+      "videoId": "nB16kS13zng",
+      "title": "A Realidade",
+      "artist": "Alan Delon, Grupo Arrocha",
+      "album": "Alan Delon & Grupo Arrocha",
+      "visibility": "public",
+      "originalLinks": {
+        "youtube": "https://youtu.be/p55ZoPI25Qg?si=oJ9PKyDHNOpd62zX",
+        "appleMusic": "",
+        "deezer": "",
+        "spotify": ""
+      }
+    },
+    {
       "videoId": "I3aYoVwG91Q",
       "title": "Chorei Pra Dentro",
       "artist": "Pedro e Benicio, Mariana Fagundes",
