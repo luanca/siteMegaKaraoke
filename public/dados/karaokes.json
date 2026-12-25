@@ -2,6 +2,32 @@
   "channelId": "UCOSx9oPg2WXFMA5CzC6HkOQ",
   "videos": [
     {
+      "videoId": "sZR5Hv_-vFg",
+      "title": "Me Nega Me Querendo",
+      "artist": "Muierada, Ana Castela, Júlia & Rafaela, Julya e Maryana, Kamila e Kavic",
+      "album": "Me Nega Me Querendo (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "",
+        "deezer": "",
+        "youtube": "https://youtu.be/yur-CmL40DY?si=3CLTdBZ-Pbt0oJOK",
+        "spotify": ""
+      }
+    },
+    {
+      "videoId": "ImqBdl3ygtI",
+      "title": "Abracadabra",
+      "artist": "Luísa Fera",
+      "album": "Prazer! (Ao Vivo)",
+      "visibility": "public",
+      "originalLinks": {
+        "appleMusic": "https://music.apple.com/br/song/abracadabra/6827330363",
+        "deezer": "",
+        "youtube": "https://youtu.be/LxZl2dE8JXc?si=rgzdqSJERS_w7gg6",
+        "spotify": ""
+      }
+    },
+    {
       "videoId": "gVwOAXma5aM",
       "title": "Nem Doeu",
       "artist": "Matheus & Kauan",
